@@ -73,7 +73,7 @@ def reset():
 def prepare_summary(months, forecast, review):
     lines = [
         "BudgetBuddy | Credit-preparation summary",
-        "Aisha, fictional Abu Dhabi freelance designer",
+        "Mohammed Salem Alnaqbi | Abu Dhabi freelance designer in a fictional scenario",
         "Classroom example using fictional transaction records.",
         f"Recorded period: {months.iloc[0]['Month']} through {months.iloc[-1]['Month']}",
         f"Observed average monthly net: {money(months['Net'].mean())}",
@@ -102,7 +102,7 @@ with st.sidebar:
 
 st.caption("CLASSROOM DEMO  /  ABU DHABI")
 st.title(page.split(". ", 1)[1])
-st.markdown("**Aisha** is a freelance designer preparing for a working-capital conversation.")
+st.markdown("**Mohammed Salem Alnaqbi** is a freelance designer in this fictional working-capital scenario.")
 data = st.session_state.transactions
 months = monthly_summary(data)
 forecast, method = forecast_next_month(months)
@@ -160,7 +160,7 @@ else:
     st.download_button(
         "Download preparation summary",
         data=prepare_summary(months, forecast, review),
-        file_name="BudgetBuddy_Aisha_Preparation_Summary.txt",
+        file_name="BudgetBuddy_Mohammed_Salem_Alnaqbi_Preparation_Summary.txt",
         mime="text/plain",
         type="primary",
     )

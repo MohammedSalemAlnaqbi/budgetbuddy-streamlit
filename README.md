@@ -1,6 +1,6 @@
 # BudgetBuddy
 
-A local Streamlit classroom demo for AIM 8604. Aisha and all records are fictional.
+A local Streamlit classroom demo for AIM 8604. The walkthrough uses Mohammed Salem Alnaqbi as its example freelancer. All financial records and events in the walkthrough are fictional.
 
 ## Run
 
