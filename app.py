@@ -73,7 +73,7 @@ def reset():
 def prepare_summary(months, forecast, review):
     lines = [
         "BudgetBuddy | Credit-preparation summary",
-        "Mohammed Salem Alnaqbi | Abu Dhabi freelance designer in a fictional scenario",
+        "Mohammed Salem Alnaqbi | UAE freelance designer in a fictional scenario",
         "Classroom example using fictional transaction records.",
         f"Recorded period: {months.iloc[0]['Month']} through {months.iloc[-1]['Month']}",
         f"Observed average monthly net: {money(months['Net'].mean())}",
@@ -100,7 +100,7 @@ with st.sidebar:
     st.caption("Fictional demo data. Entries are kept in this session.")
     st.button("Reset demo data", on_click=reset)
 
-st.caption("CLASSROOM DEMO  /  ABU DHABI")
+st.caption("CLASSROOM DEMO  /  UAE")
 st.title(page.split(". ", 1)[1])
 st.markdown("**Mohammed Salem Alnaqbi** is a freelance designer in this fictional working-capital scenario.")
 data = st.session_state.transactions
